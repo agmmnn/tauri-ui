@@ -109,6 +109,7 @@ bunx create-tauri-ui@latest remove workflow
 ## 🧑‍🍳 Built with **tauri-ui**
 
 - **[speedbox](https://github.com/agmmnn/speedbox)** — internet and DNS speed test desktop app.
+- **[deew](https://github.com/pcrlnd/deew)** — Dolby Encoding Engine wrapper for DD/DDP/Atmos/TrueHD/AC4 encoding.
 
 > _Built something with `tauri-ui`? [Open a PR](https://github.com/agmmnn/tauri-ui/pulls) adding it to this list — one line with a link and a short description._
 
